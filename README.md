@@ -310,7 +310,7 @@ http://127.0.0.1:8000/chat
 
 Enter both in the **Settings & API Keys** drawer inside the app. Get a Grok key at [console.x.ai](https://console.x.ai).
 
-> **💡 No Grok key? No problem.** BluWhale AI runs in intelligent simulation mode — it still returns meaningful responses using RAG context and web search data. Nothing breaks.
+> **💡 No Grok key? No problem.** BluWhale AI runs in intelligent simulation mode — it still returns meaningful responses using RAG context and web search data. Nothing breaks..
 
 <br>
 

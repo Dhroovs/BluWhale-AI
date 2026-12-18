@@ -110,7 +110,7 @@ Connect it to **xAI Grok** for real LLM responses, or run in **offline simulatio
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack:
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,html,css,js&theme=dark" alt="Tech Stack Icons">
